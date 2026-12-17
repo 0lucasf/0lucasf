@@ -1,12 +1,12 @@
 <div align="center">
 
-# Lucas Barros de França
+# Lucas França
 
 **Desenvolvedor PHP · Laravel · MySQL · Firebird**
 
 Técnico em Redes de Computadores — Bom Conselho, PE
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-frança-8955223a0/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-franca-dev)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:000.lucas.f@gmail.com)
 [![Lattes](https://img.shields.io/badge/Lattes_CNPq-005CA9?style=for-the-badge)](http://lattes.cnpq.br/3873100679152006)
 
@@ -16,9 +16,9 @@ Técnico em Redes de Computadores — Bom Conselho, PE
 
 ## Sobre
 
-Técnico em Redes de Computadores formado pela ETE Francisco de Matos Sobrinho (2024–2026), onde fui monitor de Matemática e de Transição, vice-presidente do Grêmio Estudantil e participei de quatro projetos de pesquisa FACEPE — EmpatiBot CRIA (IA generativa), BoviGuard (monitoramento de bovinos com LoRa), Educação Digital Crítica e Laboratório de Fotografia Química.
+Lucas França é Técnico em Redes de Computadores formado pela ETE Francisco de Matos Sobrinho (2024–2026), onde atuou como monitor de Matemática e de Transição, vice-presidente do Grêmio Estudantil e participou de quatro projetos de pesquisa FACEPE — EmpatiBot CRIA (IA generativa), BoviGuard (monitoramento de bovinos com LoRa), Educação Digital Crítica e Laboratório de Fotografia Química.
 
-Construo sistemas que resolvem problemas reais de pequenas empresas — estoque, fiado, entregas, caixa, agendamento, crediário e ponto — e busco minha primeira oportunidade como programador, com disponibilidade para trabalho presencial em Garanhuns e região. Inglês intermediário.
+Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — estoque, fiado, entregas, caixa, agendamento, crediário e ponto — e busca a primeira oportunidade como programador, com disponibilidade para trabalho presencial em Garanhuns e região. Inglês intermediário.
 
 ## Tecnologias
 
@@ -39,7 +39,7 @@ Construo sistemas que resolvem problemas reais de pequenas empresas — estoque,
 - **Back-end:** PHP orientado a objetos, PDO e Laravel (Eloquent, Blade, migrations, testes com PHPUnit)
 - **Banco de dados:** MySQL e Firebird (triggers, stored procedures, views, generators), SQL
 - **Front-end:** HTML5, CSS e JavaScript
-- **Também estudo:** Java, Python, C/C++, redes e inteligência artificial
+- **Também estuda:** Java, Python, C/C++, redes e inteligência artificial
 
 ## Projetos
 
