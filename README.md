@@ -24,6 +24,19 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 
 <div align="center">
 
+<img src="assets/php.png" alt="PHP" height="56">
+<img src="assets/laravel.png" alt="Laravel" height="56">
+<img src="assets/mysql.png" alt="MySQL" height="56">
+<img src="assets/firebird.png" alt="Firebird" height="56">
+<img src="assets/sql.png" alt="SQL" height="56">
+<img src="assets/git.png" alt="Git" height="56">
+<img src="assets/html5.png" alt="HTML5" height="56">
+<img src="assets/css3.png" alt="CSS3" height="56">
+
+</div>
+
+<div align="center">
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
