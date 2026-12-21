@@ -16,19 +16,6 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 
 ## Tecnologias
 
-<div align="center">
-
-<img src="assets/php.png" alt="PHP" height="44">
-<img src="assets/laravel.png" alt="Laravel" height="44">
-<img src="assets/mysql.png" alt="MySQL" height="44">
-<img src="assets/firebird.png" alt="Firebird" height="44">
-<img src="assets/sql.png" alt="SQL" height="44">
-<img src="assets/git.png" alt="Git" height="44">
-<img src="assets/html5.png" alt="HTML5" height="44">
-<img src="assets/css3.png" alt="CSS3" height="44">
-
-</div>
-
 - **Back-end:** PHP orientado a objetos, PDO e Laravel (Eloquent, Blade, migrations, testes com PHPUnit)
 - **Banco de dados:** MySQL e Firebird (triggers, stored procedures, views, generators), SQL
 - **Front-end:** HTML5, CSS e JavaScript
