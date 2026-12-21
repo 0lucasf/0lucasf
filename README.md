@@ -18,8 +18,7 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,git,html,css,js,linux" alt="PHP, Laravel, MySQL, Git, HTML, CSS, JavaScript e Linux">
-<br>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,git,html,css,js,linux" alt="PHP, Laravel, MySQL, Git, HTML, CSS, JavaScript e Linux" height="48">
 <img src="assets/firebird.png" alt="Firebird" height="48">
 <img src="assets/sql.png" alt="SQL" height="48">
 
@@ -30,7 +29,7 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 - **Front-end:** HTML5, CSS e JavaScript
 - **Também estuda:** Java, Python, C/C++, redes e inteligência artificial
 
-## Projetos
+## Projetos em destaque
 
 | Projeto | Descrição | Stack |
 |---|---|---|
