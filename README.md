@@ -24,14 +24,10 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 
 <div align="center">
 
-<img src="assets/icon-php.png" alt="PHP" width="52">
-<img src="assets/icon-laravel.png" alt="Laravel" width="52">
-<img src="assets/icon-mysql.png" alt="MySQL" width="52">
-<img src="assets/icon-firebird.png" alt="Firebird" width="52">
-<img src="assets/icon-sql.png" alt="SQL" width="52">
-<img src="assets/icon-git.png" alt="Git" width="52">
-<img src="assets/icon-html5.png" alt="HTML5" width="52">
-<img src="assets/icon-css3.png" alt="CSS3" width="52">
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,git,html,css,js,linux" alt="PHP, Laravel, MySQL, Git, HTML, CSS, JavaScript e Linux">
+<br>
+<img src="assets/firebird.png" alt="Firebird" height="48">
+<img src="assets/sql.png" alt="SQL" height="48">
 
 </div>
 
