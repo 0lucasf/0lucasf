@@ -8,6 +8,12 @@
 
 </div>
 
+<div align="center">
+
+### Olá, eu sou o Lucas França
+
+</div>
+
 ## Sobre
 
 Lucas França é Técnico em Redes de Computadores formado pela ETE Francisco de Matos Sobrinho (2024–2026), onde atuou como monitor de Matemática e de Transição, vice-presidente do Grêmio Estudantil e participou de quatro projetos de pesquisa FACEPE — EmpatiBot CRIA (IA generativa), BoviGuard (monitoramento de bovinos com LoRa), Educação Digital Crítica e Laboratório de Fotografia Química.
@@ -18,24 +24,14 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 
 <div align="center">
 
-<img src="assets/php.png" alt="PHP" height="52">
-<img src="assets/laravel.png" alt="Laravel" height="52">
-<img src="assets/mysql.png" alt="MySQL" height="52">
-<img src="assets/firebird.png" alt="Firebird" height="52">
-<img src="assets/sql.png" alt="SQL" height="52">
-<img src="assets/git.png" alt="Git" height="52">
-<img src="assets/html5.png" alt="HTML5" height="52">
-<img src="assets/css3.png" alt="CSS3" height="52">
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebird](https://img.shields.io/badge/Firebird-EF3E2D?style=for-the-badge&logo=firebird&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<img src="assets/icon-php.png" alt="PHP" width="52">
+<img src="assets/icon-laravel.png" alt="Laravel" width="52">
+<img src="assets/icon-mysql.png" alt="MySQL" width="52">
+<img src="assets/icon-firebird.png" alt="Firebird" width="52">
+<img src="assets/icon-sql.png" alt="SQL" width="52">
+<img src="assets/icon-git.png" alt="Git" width="52">
+<img src="assets/icon-html5.png" alt="HTML5" width="52">
+<img src="assets/icon-css3.png" alt="CSS3" width="52">
 
 </div>
 
