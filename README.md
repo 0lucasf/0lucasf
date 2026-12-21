@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Lucas França — Desenvolvedor PHP, Laravel, MySQL e Firebird" width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-franca-dev)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:000.lucas.f@gmail.com)
-[![Lattes](https://img.shields.io/badge/Lattes_CNPq-005CA9?style=for-the-badge)](http://lattes.cnpq.br/3873100679152006)
+<a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="assets/linkedin.png" alt="LinkedIn" height="36"></a>
+<a href="mailto:000.lucas.f@gmail.com"><img src="assets/gmail.png" alt="Gmail" height="36"></a>
+<a href="http://lattes.cnpq.br/3873100679152006"><img src="assets/lattes.png" alt="Currículo Lattes" height="36"></a>
 
 </div>
 
