@@ -16,6 +16,29 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 
 ## Tecnologias
 
+<div align="center">
+
+<img src="assets/php.png" alt="PHP" height="52">
+<img src="assets/laravel.png" alt="Laravel" height="52">
+<img src="assets/mysql.png" alt="MySQL" height="52">
+<img src="assets/firebird.png" alt="Firebird" height="52">
+<img src="assets/sql.png" alt="SQL" height="52">
+<img src="assets/git.png" alt="Git" height="52">
+<img src="assets/html5.png" alt="HTML5" height="52">
+<img src="assets/css3.png" alt="CSS3" height="52">
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebird](https://img.shields.io/badge/Firebird-EF3E2D?style=for-the-badge&logo=firebird&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
 - **Back-end:** PHP orientado a objetos, PDO e Laravel (Eloquent, Blade, migrations, testes com PHPUnit)
 - **Banco de dados:** MySQL e Firebird (triggers, stored procedures, views, generators), SQL
 - **Front-end:** HTML5, CSS e JavaScript
