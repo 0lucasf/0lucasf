@@ -33,6 +33,7 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — es
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [produtos-ncm](https://github.com/0lucasf/produtos-ncm) | Cadastro de produtos com NCM validado na tabela oficial da Receita Federal (10.516 códigos), login, painel, CRUD e sugestão por código ou descrição | Laravel · SQLite |
 | [agendamento-laravel](https://github.com/0lucasf/agendamento-laravel) | Agenda de barbearia sem conflito de horário, com testes automatizados | Laravel · MySQL |
 | [crediario-parcelas](https://github.com/0lucasf/crediario-parcelas) | Carnê de loja com parcelas geradas por stored procedure | PHP · Firebird |
 | [controle-validade](https://github.com/0lucasf/controle-validade) | Controle de validade e lotes para mercadinho/farmácia | PHP · Firebird |
