@@ -12,7 +12,7 @@
 
 Lucas França é Técnico em Redes de Computadores formado pela ETE Francisco de Matos Sobrinho (2024–2026), onde atuou como monitor de Matemática e de Transição, vice-presidente do Grêmio Estudantil e participou de quatro projetos de pesquisa FACEPE — EmpatiBot CRIA (IA generativa), BoviGuard (monitoramento de bovinos com LoRa), Educação Digital Crítica e Laboratório de Fotografia Química.
 
-Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas — estoque, fiado, entregas, caixa, agendamento, crediário e ponto — e busca a primeira oportunidade como programador, com disponibilidade para trabalho presencial em Garanhuns e região. Inglês intermediário.
+Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas como estoque, fiado, entregas, caixa, agendamento, crediário e ponto.
 
 ## Tecnologias
 
