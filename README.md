@@ -51,7 +51,7 @@ Cada projeto tem README com o problema que resolve, como rodar e as limitações
 
 - **Técnico em Redes de Computadores** — ETE Francisco de Matos Sobrinho (2024–2026)
 - Desenvolvimento Backend com PHP: POO e Integração com MySQL (30h) — IFRS
-- PHP para Iniciantes (30h) — IFRS
+- PHP: Fundamentos Práticos para o Desenvolvimento Web  (30h) — IFRS
 - HTML5: Fundamentos para Construção de Páginas Web Modernas (40h) — IFRS
 - Administrando Banco de Dados (15h) — Fundação Bradesco
 
