@@ -39,7 +39,7 @@ Ele tem visão de sistema completo, mas direciona a evolução técnica para bac
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,vscode" alt="Git e VS Code" height="52"> <img src="assets/composer-icone.png" alt="Composer" height="46"> <img src="https://skillicons.dev/icons?i=postman" alt="Postman" height="52">
+<img src="https://skillicons.dev/icons?i=git,vscode" alt="Git e VS Code" height="52"> <img src="assets/composer-icone.png" alt="Composer" height="49"> <img src="https://skillicons.dev/icons?i=postman" alt="Postman" height="52">
 
 </div>
 
