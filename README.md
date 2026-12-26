@@ -39,7 +39,7 @@ Ele tem visão de sistema completo, mas direciona a evolução técnica para bac
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,linux" alt="Git e Linux" height="52">
+<img src="https://skillicons.dev/icons?i=git,github" alt="Git e GitHub" height="52">
 
 </div>
 
