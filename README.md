@@ -2,9 +2,6 @@
 
 <img src="assets/banner.png" alt="Lucas França — Desenvolvedor Full Stack" width="100%">
 
-<a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="assets/contato-linkedin.png" alt="LinkedIn" height="40"></a>
-<a href="mailto:000.lucas.f@gmail.com"><img src="assets/contato-gmail.png" alt="Gmail" height="40"></a>
-<a href="http://lattes.cnpq.br/3873100679152006"><img src="assets/contato-lattes.png" alt="Currículo Lattes" height="40"></a>
 
 </div>
 
