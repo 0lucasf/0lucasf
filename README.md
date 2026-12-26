@@ -10,9 +10,20 @@
 
 ## Sobre
 
-Lucas França é Técnico em Redes de Computadores formado pela ETE Francisco de Matos Sobrinho (2024–2026), onde atuou como monitor de Matemática e de Transição, vice-presidente do Grêmio Estudantil e participou de quatro projetos de pesquisa FACEPE — EmpatiBot CRIA (IA generativa), BoviGuard (monitoramento de bovinos com LoRa), Educação Digital Crítica e Laboratório de Fotografia Química.
+Lucas França é Desenvolvedor Full Stack, Técnico em Redes de Computadores formado pela ETE Francisco de Matos Sobrinho (2024–2026), com foco em backend PHP e Java, desenvolvendo sistemas completos para pequenas empresas, da modelagem de dados à entrega funcionando.
 
-Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas como estoque, fiado, entregas, caixa, agendamento e crediário.
+Ele trabalha com PHP (Laravel) e Java (Jakarta EE e Spring Boot), construindo regras de negócio, CRUDs completos, autenticação, APIs REST e integrações. No front-end, usa HTML5, CSS3 e JavaScript.
+
+Ao longo da trajetória, desenvolveu e publicou sistemas reais e testados, como:
+
+- Cadastro de produtos com NCM validado na tabela oficial da Receita Federal
+- Agendamento para barbearia sem conflito de horário, com testes automatizados
+- Crediário com carnê e parcelas geradas por stored procedure em Firebird
+- Estoque, fiado, entregas, fluxo de caixa e ordens de serviço para pequenos comércios
+
+Também participou de quatro projetos de pesquisa FACEPE na ETE Francisco de Matos Sobrinho — EmpatiBot CRIA (IA generativa), BoviGuard (monitoramento de bovinos com LoRa), Educação Digital Crítica e Laboratório de Fotografia Química — e atuou como monitor de Matemática e vice-presidente do Grêmio Estudantil.
+
+Ele tem visão de sistema completo, mas direciona a evolução técnica para backend robusto e bem testado, construindo soluções que resolvem problemas reais de pequenas empresas, com código limpo e entrega que funciona de verdade.
 
 ## Tecnologias
 
