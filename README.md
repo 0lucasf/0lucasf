@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Lucas França — Desenvolvedor PHP, Laravel, MySQL e Firebird" width="100%">
+<img src="assets/banner.png" alt="Lucas França — Desenvolvedor Full Stack" width="100%">
 
 <a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="assets/badge-linkedin.png" alt="LinkedIn" height="42"></a>
 <a href="mailto:000.lucas.f@gmail.com"><img src="assets/badge-gmail.png" alt="Gmail" height="42"></a>
