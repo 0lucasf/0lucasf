@@ -30,8 +30,8 @@ Ele tem visão de sistema completo, mas direciona a evolução técnica para bac
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql,git,js,html,css,java,spring,linux" alt="PHP, Laravel, MySQL, Git, JavaScript, HTML5, CSS3, Java, Spring Boot e Linux" height="48">
-<img src="assets/firebird.png" alt="Firebird" height="48">
-<img src="assets/sql.png" alt="SQL" height="48">
+<img src="assets/firebird-icon.png" alt="Firebird" height="48">
+<img src="assets/sql-icon.png" alt="SQL" height="48">
 
 </div>
 
