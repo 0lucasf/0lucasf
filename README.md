@@ -29,7 +29,17 @@ Ele tem visão de sistema completo, mas direciona a evolução técnica para bac
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,git,js,html,css,java,spring,linux" alt="PHP, Laravel, MySQL, Git, JavaScript, HTML5, CSS3, Java, Spring Boot e Linux" height="48">
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql" alt="PHP, Laravel, Java, Spring Boot e MySQL" height="52">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=js,html,css" alt="JavaScript, HTML5 e CSS3" height="52">
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,linux" alt="Git e Linux" height="52">
 
 </div>
 
