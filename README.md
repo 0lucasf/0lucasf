@@ -18,16 +18,16 @@ Ele desenvolve sistemas que resolvem problemas reais de pequenas empresas como e
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,git,html,css,js,linux" alt="PHP, Laravel, MySQL, Git, HTML, CSS, JavaScript e Linux" height="48">
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,git,js,html,css,java,spring,linux" alt="PHP, Laravel, MySQL, Git, JavaScript, HTML5, CSS3, Java, Spring Boot e Linux" height="48">
 <img src="assets/firebird.png" alt="Firebird" height="48">
 <img src="assets/sql.png" alt="SQL" height="48">
 
 </div>
 
-- **Back-end:** PHP orientado a objetos, PDO e Laravel (Eloquent, Blade, migrations, testes com PHPUnit)
+- **Back-end:** PHP orientado a objetos, PDO e Laravel (Eloquent, Blade, migrations, testes com PHPUnit); Java, Jakarta EE e Spring Boot
 - **Banco de dados:** MySQL e Firebird (triggers, stored procedures, views, generators), SQL
 - **Front-end:** HTML5, CSS e JavaScript
-- **Também estuda:** Java, Python, C/C++, redes e inteligência artificial
+- **Também estuda:** Python, C/C++, redes e inteligência artificial
 
 ## Projetos em destaque
 
