@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Lucas França — Desenvolvedor Full Stack" width="100%">
 
-<a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="assets/badge-linkedin.png" alt="LinkedIn" height="42"></a>
-<a href="mailto:000.lucas.f@gmail.com"><img src="assets/badge-gmail.png" alt="Gmail" height="42"></a>
-<a href="http://lattes.cnpq.br/3873100679152006"><img src="assets/badge-lattes.png" alt="Currículo Lattes" height="42"></a>
+<a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="assets/badge-linkedin-v2.png" alt="LinkedIn" height="42"></a>
+<a href="mailto:000.lucas.f@gmail.com"><img src="assets/badge-gmail-v2.png" alt="Gmail" height="42"></a>
+<a href="http://lattes.cnpq.br/3873100679152006"><img src="assets/badge-lattes-v2.png" alt="Currículo Lattes" height="42"></a>
 
 </div>
 
