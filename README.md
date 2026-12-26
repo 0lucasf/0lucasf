@@ -5,6 +5,8 @@
 
 </div>
 
+🌐 **Site:** https://0lucasf.github.io
+
 ## Sobre
 
 Lucas França é Desenvolvedor Full Stack, Técnico em Redes de Computadores formado pela ETE Francisco de Matos Sobrinho (2024–2026), com foco em backend PHP e Java, desenvolvendo sistemas completos para pequenas empresas, da modelagem de dados à entrega funcionando.
