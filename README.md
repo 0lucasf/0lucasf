@@ -12,6 +12,24 @@ Lucas França é desenvolvedor Full Stack de Bom Conselho, PE, com foco em back-
 
 Ele constrói sistemas completos para pequenas empresas — da modelagem de dados à entrega funcionando — e publica os projetos com README, instruções de execução e limitações declaradas. Na escola, participou de quatro projetos de pesquisa FACEPE no Espaço CRIA (EmpatiBot CRIA, BoviGuard, Educação Digital Crítica e Laboratório de Fotografia Química), foi monitor de Matemática e vice-presidente do Grêmio Estudantil.
 
+## Tecnologias
+
+<div align="center">
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql" height="52" alt="PHP, Laravel, Java, Spring Boot e MySQL"> <img src="assets/jakarta-icon.png" height="52" alt="Jakarta EE">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=js,html,css" height="52" alt="JavaScript, HTML5 e CSS3">
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,vscode" height="52" alt="Git e VS Code"> <img src="assets/composer-icone.png" height="49" alt="Composer"> <img src="https://skillicons.dev/icons?i=postman" height="52" alt="Postman">
+
+</div>
+
 ## Competências, por nível de evidência
 
 Os níveis abaixo refletem o que os repositórios públicos deste perfil comprovam — não uma lista de desejos.
