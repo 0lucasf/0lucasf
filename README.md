@@ -18,7 +18,7 @@ Ele constrói sistemas completos para pequenas empresas — da modelagem de dado
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql,postgres" height="52" alt="PHP, Laravel, Java, Spring Boot, MySQL e PostgreSQL"> <img src="assets/jakarta-icon.png" height="46" alt="Jakarta EE (em estudo)">
+<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql" height="52" alt="PHP, Laravel, Java, Spring Boot e MySQL"> <img src="assets/postgres-icon.png" height="52" alt="PostgreSQL"> <img src="assets/jakarta-icon.png" height="46" alt="Jakarta EE (em estudo)">
 
 **Frontend**
 
