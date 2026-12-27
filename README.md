@@ -48,7 +48,7 @@ Conferidos via API do GitHub em 26/12/2026, sobre os 18 projetos próprios públ
 - **9 projetos com suíte de testes rodando no CI**: 5 Laravel (PHPUnit), 3 JavaScript puro (node:test) e 1 Java/Spring Boot (JUnit, com integração contra PostgreSQL real).
 - **9 sistemas PHP sem framework com CI de sintaxe** (`php -l` em PHP 8.2 e 8.3); em 6 deles o CI também importa o `database.sql` num MariaDB 10.11 real, duas vezes, para provar que o schema é reexecutável sem duplicar dados. Os 3 sistemas Firebird têm, por ora, só a checagem de sintaxe no CI — limitação declarada, não escondida.
 - **240 casos de teste versionados** nos repositórios (234 sem contar os `ExampleTest` de scaffold do Laravel): 117 em PHPUnit, 84 em node:test e 39 em JUnit. Contagem feita sobre os métodos/casos declarados no código-fonte publicado.
-- **5 pull requests open source abertos** (nenhum mesclado ainda), detalhados abaixo.
+- **5 contribuições open source**: 1 incorporada (runthere, tradução de documentação), 3 abertas aguardando revisão e 1 em draft, detalhadas abaixo.
 
 ## Projetos em destaque
 
@@ -80,7 +80,7 @@ São **240 casos de teste versionados** (234 sem os `ExampleTest` de scaffold), 
 
 ## Contribuições open source
 
-Contribuições a projetos de outras comunidades, com o estado de cada pull request em 26/12/2026. Nenhum foi mesclado ainda; a autoria é da contribuição descrita, não dos projetos.
+Contribuições a projetos de outras comunidades, com o estado de cada pull request em 26/12/2026. A autoria é da contribuição descrita, não dos projetos.
 
 | Pull request | Contribuição | Estado em 26/12/2026 |
 |---|---|---|
@@ -88,7 +88,7 @@ Contribuições a projetos de outras comunidades, com o estado de cada pull requ
 | [crazy-goat/workerman-bundle#1319](https://github.com/crazy-goat/workerman-bundle/pull/1319) | Validação de host/porta inválidos em `servers[].listen` antes de subir o worker, com exceção própria e testes | Aberto, aguardando revisão |
 | [laraxot/laravelpizza.com#616](https://github.com/laraxot/laravelpizza.com/pull/616) | Internacionalização em Blade/Laravel: rótulo padrão do widget Meetup via chave de tradução `pub_theme`, em inglês e italiano | Aberto, aguardando revisão; GitGuardian verde |
 | [ChurchCRM/CRM#14481](https://github.com/ChurchCRM/CRM/pull/14481) | Teste Cypress cobrindo as opções dos dropdowns de membro adicionado no editor de família | Aberto em **draft**, aguardando revisão; sem check-runs reportados no commit atual |
-| [ApoorvSaxena0109/runthere#260](https://github.com/ApoorvSaxena0109/runthere/pull/260) | Tradução do README para português brasileiro, registrada no validador de traduções do projeto | Aberto, aguardando revisão |
+| [ApoorvSaxena0109/runthere#260](https://github.com/ApoorvSaxena0109/runthere/pull/260) | Tradução do README para português brasileiro (documentação), registrada no validador de traduções do projeto | **Incorporada** em 26/12/2026 via [#278](https://github.com/ApoorvSaxena0109/runthere/pull/278); [tradução na main](https://github.com/ApoorvSaxena0109/runthere/blob/main/i18n/README.pt-BR.md) |
 
 ## Formação e cursos
 
