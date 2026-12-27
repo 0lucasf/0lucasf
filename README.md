@@ -47,14 +47,14 @@ Conferidos via API do GitHub em 26/12/2026, sobre os 18 projetos próprios públ
 - **CI em 18 de 18 projetos**, com o último run da branch `main` concluído com sucesso nos 18.
 - **9 projetos com suíte de testes rodando no CI**: 5 Laravel (PHPUnit), 3 JavaScript puro (node:test) e 1 Java/Spring Boot (JUnit, com integração contra PostgreSQL real).
 - **9 sistemas PHP sem framework com CI de sintaxe** (`php -l` em PHP 8.2 e 8.3); em 6 deles o CI também importa o `database.sql` num MariaDB 10.11 real, duas vezes, para provar que o schema é reexecutável sem duplicar dados. Os 3 sistemas Firebird têm, por ora, só a checagem de sintaxe no CI — limitação declarada, não escondida.
-- **237 casos de teste versionados** nos repositórios (231 sem contar os `ExampleTest` de scaffold do Laravel): 117 em PHPUnit, 84 em node:test e 36 em JUnit. Contagem feita sobre os métodos/casos declarados no código-fonte publicado.
+- **240 casos de teste versionados** nos repositórios (234 sem contar os `ExampleTest` de scaffold do Laravel): 117 em PHPUnit, 84 em node:test e 39 em JUnit. Contagem feita sobre os métodos/casos declarados no código-fonte publicado.
 - **5 pull requests open source abertos** (nenhum mesclado ainda), detalhados abaixo.
 
 ## Projetos em destaque
 
 | Projeto | O que demonstra | Stack |
 |---|---|---|
-| [spring-boot-production-ready-starter](https://github.com/0lucasf/spring-boot-production-ready-starter) | Base de aplicação Java com migrações versionadas, health probes, container sem root, 36 testes e CI com integração contra PostgreSQL real, recuperação de crash e varredura Trivy | Java 21 · Spring Boot · PostgreSQL · Flyway · Docker |
+| [spring-boot-production-ready-starter](https://github.com/0lucasf/spring-boot-production-ready-starter) | Base de aplicação Java com migrações versionadas, health probes, container sem root, 39 testes e CI com integração contra PostgreSQL real, recuperação de crash e varredura Trivy | Java 21 · Spring Boot · PostgreSQL · Flyway · Docker |
 | [produtos-ncm](https://github.com/0lucasf/produtos-ncm) | Cadastro de produtos com NCM validado na tabela oficial da Receita Federal (10.516 códigos), login, painel, CRUD e sugestão por código ou descrição; 24 testes PHPUnit no CI | Laravel · SQLite |
 | [api-agendamentos](https://github.com/0lucasf/api-agendamentos) | API REST de agendamentos com login por token; cada usuário só acessa os próprios horários, sem sobreposição; 39 testes PHPUnit no CI | Laravel · Sanctum |
 | [pagamento-stripe-teste](https://github.com/0lucasf/pagamento-stripe-teste) | Loja com checkout hospedado do Stripe em modo teste e confirmação de pedido por webhook assinado | Laravel · Stripe (teste) |
@@ -65,7 +65,7 @@ Os demais repositórios públicos cobrem estoque, fiado, entregas, fluxo de caix
 
 ## Qualidade e testes
 
-São **237 casos de teste versionados** (231 sem os `ExampleTest` de scaffold), distribuídos assim:
+São **240 casos de teste versionados** (234 sem os `ExampleTest` de scaffold), distribuídos assim:
 
 | Suíte | Projetos | Casos |
 |---|---|---|
@@ -73,7 +73,7 @@ São **237 casos de teste versionados** (231 sem os `ExampleTest` de scaffold), 
 | node:test (JavaScript puro) | site-negocio-local (34), quadro-tarefas (32), painel-cambio (18) | 84 |
 | JUnit (Java/Spring Boot) | spring-boot-production-ready-starter | 36 |
 
-- **spring-boot-production-ready-starter:** 36 testes; CI com integração contra PostgreSQL real via TCP, stack Docker Compose com readiness, recuperação após `SIGKILL` do banco e auditoria Trivy da imagem. Build com Maven Wrapper e migrações Flyway versionadas.
+- **spring-boot-production-ready-starter:** 39 testes; CI com integração contra PostgreSQL real via TCP, stack Docker Compose com readiness, recuperação após `SIGKILL` do banco e auditoria Trivy da imagem. Build com Maven Wrapper e migrações Flyway versionadas.
 - **agendamento-laravel:** 20 testes de feature cobrindo as regras de conflito de horário; CI no GitHub Actions com testes, Pint, PHPStan/Larastan nível 5 e Composer Audit.
 - **Demais projetos Laravel** (API, fila de e-mails, pagamento, produtos NCM): suítes PHPUnit próprias rodando no CI, com dublês onde um serviço externo seria chamado — a suíte do pagamento, por exemplo, nunca chama a API do Stripe — e Composer Audit em quatro dos cinco projetos Laravel.
 - **Sistemas PHP sem framework:** CI de sintaxe em PHP 8.2/8.3 nos 9; importação do schema em MariaDB real nos 6 sistemas MySQL. Os 3 sistemas Firebird ainda não têm teste de integração no CI (o crediário tem um script de regressão versionado, executado manualmente contra um banco Firebird).
