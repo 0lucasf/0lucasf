@@ -18,7 +18,7 @@ Ele constrói sistemas completos para pequenas empresas — da modelagem de dado
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql" height="52" alt="PHP, Laravel, Java, Spring Boot e MySQL"> <img src="assets/jakarta-icon.png" height="52" alt="Jakarta EE">
+<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql,postgres" height="52" alt="PHP, Laravel, Java, Spring Boot, MySQL e PostgreSQL"> <img src="assets/jakarta-icon.png" height="52" alt="Jakarta EE (em estudo)">
 
 **Frontend**
 
@@ -26,7 +26,7 @@ Ele constrói sistemas completos para pequenas empresas — da modelagem de dado
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,vscode" height="52" alt="Git e VS Code"> <img src="assets/composer-icone.png" height="49" alt="Composer"> <img src="https://skillicons.dev/icons?i=postman" height="52" alt="Postman">
+<img src="https://skillicons.dev/icons?i=git,vscode" height="52" alt="Git e VS Code"> <img src="assets/composer-icone.png" height="49" alt="Composer"> <img src="https://skillicons.dev/icons?i=postman,docker,githubactions" height="52" alt="Postman, Docker e GitHub Actions">
 
 </div>
 
@@ -36,17 +36,27 @@ Os níveis abaixo refletem o que os repositórios públicos deste perfil comprov
 
 | Nível | Tecnologias e práticas |
 |---|---|
-| **Prática comprovada em projetos públicos** | PHP orientado a objetos e Laravel (Eloquent, Blade, migrations, autenticação, filas/jobs); APIs REST com token (Sanctum) e webhook assinado; MySQL e SQL; Firebird com stored procedures, triggers, views e generators (PSQL); JavaScript, HTML5 e CSS3 sem framework; Git e GitHub; testes com PHPUnit; Composer |
-| **Em desenvolvimento, com projeto público recente** | Java 21 e Spring Boot; PostgreSQL; Flyway; Docker e Docker Compose; Maven; GitHub Actions (CI em dois repositórios) |
+| **Prática comprovada em projetos públicos** | PHP orientado a objetos e Laravel (Eloquent, Blade, migrations, autenticação, filas/jobs); APIs REST com token (Sanctum) e webhook assinado; MySQL e SQL; Firebird com stored procedures, triggers, views e generators (PSQL); JavaScript, HTML5 e CSS3 sem framework; Git e GitHub; testes com PHPUnit e node:test; Composer; GitHub Actions (CI nos 18 projetos próprios) |
+| **Em desenvolvimento, com projeto público recente** | Java 21 e Spring Boot; PostgreSQL; Flyway; Docker e Docker Compose; Maven (todos exercitados no spring-boot-production-ready-starter) |
 | **Em estudo, ainda sem projeto público** | Jakarta EE; React e TypeScript; Python; C/C++ |
+
+## Indicadores verificados
+
+Conferidos via API do GitHub em 26/12/2026, sobre os 18 projetos próprios públicos (sem contar o repositório do perfil, o do site portfólio e os 5 forks de contribuições open source):
+
+- **CI em 18 de 18 projetos**, com o último run da branch `main` concluído com sucesso nos 18.
+- **9 projetos com suíte de testes rodando no CI**: 5 Laravel (PHPUnit), 3 JavaScript puro (node:test) e 1 Java/Spring Boot (JUnit, com integração contra PostgreSQL real).
+- **9 sistemas PHP sem framework com CI de sintaxe** (`php -l` em PHP 8.2 e 8.3); em 6 deles o CI também importa o `database.sql` num MariaDB 10.11 real, duas vezes, para provar que o schema é reexecutável sem duplicar dados. Os 3 sistemas Firebird têm, por ora, só a checagem de sintaxe no CI — limitação declarada, não escondida.
+- **237 casos de teste versionados** nos repositórios (231 sem contar os `ExampleTest` de scaffold do Laravel): 117 em PHPUnit, 84 em node:test e 36 em JUnit. Contagem feita sobre os métodos/casos declarados no código-fonte publicado.
+- **5 pull requests open source abertos** (nenhum mesclado ainda), detalhados abaixo.
 
 ## Projetos em destaque
 
 | Projeto | O que demonstra | Stack |
 |---|---|---|
-| [spring-boot-production-ready-starter](https://github.com/0lucasf/spring-boot-production-ready-starter) | Base de aplicação Java com migrações versionadas, health probes, container sem root e CI com testes de integração contra PostgreSQL real, recuperação de crash e varredura Trivy | Java 21 · Spring Boot · PostgreSQL · Flyway · Docker |
-| [produtos-ncm](https://github.com/0lucasf/produtos-ncm) | Cadastro de produtos com NCM validado na tabela oficial da Receita Federal (10.516 códigos), login, painel, CRUD e sugestão por código ou descrição | Laravel · SQLite |
-| [api-agendamentos](https://github.com/0lucasf/api-agendamentos) | API REST de agendamentos com login por token; cada usuário só acessa os próprios horários, sem sobreposição | Laravel · Sanctum |
+| [spring-boot-production-ready-starter](https://github.com/0lucasf/spring-boot-production-ready-starter) | Base de aplicação Java com migrações versionadas, health probes, container sem root, 36 testes e CI com integração contra PostgreSQL real, recuperação de crash e varredura Trivy | Java 21 · Spring Boot · PostgreSQL · Flyway · Docker |
+| [produtos-ncm](https://github.com/0lucasf/produtos-ncm) | Cadastro de produtos com NCM validado na tabela oficial da Receita Federal (10.516 códigos), login, painel, CRUD e sugestão por código ou descrição; 24 testes PHPUnit no CI | Laravel · SQLite |
+| [api-agendamentos](https://github.com/0lucasf/api-agendamentos) | API REST de agendamentos com login por token; cada usuário só acessa os próprios horários, sem sobreposição; 39 testes PHPUnit no CI | Laravel · Sanctum |
 | [pagamento-stripe-teste](https://github.com/0lucasf/pagamento-stripe-teste) | Loja com checkout hospedado do Stripe em modo teste e confirmação de pedido por webhook assinado | Laravel · Stripe (teste) |
 | [agendamento-laravel](https://github.com/0lucasf/agendamento-laravel) | Agenda de barbearia sem conflito de horário, com 20 testes de feature e CI (testes, Pint, PHPStan/Larastan e Composer Audit) | Laravel · MySQL |
 | [crediario-parcelas](https://github.com/0lucasf/crediario-parcelas) | Crediário com carnê e parcelas geradas por stored procedure no banco | PHP · Firebird |
@@ -55,9 +65,18 @@ Os demais repositórios públicos cobrem estoque, fiado, entregas, fluxo de caix
 
 ## Qualidade e testes
 
+São **237 casos de teste versionados** (231 sem os `ExampleTest` de scaffold), distribuídos assim:
+
+| Suíte | Projetos | Casos |
+|---|---|---|
+| PHPUnit (Laravel) | api-agendamentos (39), produtos-ncm (24), pagamento-stripe-teste (23), agendamento-laravel (20), fila-emails-laravel (11) | 117 |
+| node:test (JavaScript puro) | site-negocio-local (34), quadro-tarefas (32), painel-cambio (18) | 84 |
+| JUnit (Java/Spring Boot) | spring-boot-production-ready-starter | 36 |
+
+- **spring-boot-production-ready-starter:** 36 testes; CI com integração contra PostgreSQL real via TCP, stack Docker Compose com readiness, recuperação após `SIGKILL` do banco e auditoria Trivy da imagem. Build com Maven Wrapper e migrações Flyway versionadas.
 - **agendamento-laravel:** 20 testes de feature cobrindo as regras de conflito de horário; CI no GitHub Actions com testes, Pint, PHPStan/Larastan nível 5 e Composer Audit.
-- **spring-boot-production-ready-starter:** 25 testes; CI com integração contra PostgreSQL real via TCP, stack Docker Compose com readiness, recuperação após `SIGKILL` do banco e auditoria Trivy da imagem.
-- **Projetos Laravel do portfólio** (API, fila de e-mails, pagamento): suítes PHPUnit próprias, com dublês onde um serviço externo seria chamado — a suíte do pagamento, por exemplo, nunca chama a API do Stripe.
+- **Demais projetos Laravel** (API, fila de e-mails, pagamento, produtos NCM): suítes PHPUnit próprias rodando no CI, com dublês onde um serviço externo seria chamado — a suíte do pagamento, por exemplo, nunca chama a API do Stripe — e Composer Audit em quatro dos cinco projetos Laravel.
+- **Sistemas PHP sem framework:** CI de sintaxe em PHP 8.2/8.3 nos 9; importação do schema em MariaDB real nos 6 sistemas MySQL. Os 3 sistemas Firebird ainda não têm teste de integração no CI (o crediário tem um script de regressão versionado, executado manualmente contra um banco Firebird).
 
 ## Contribuições open source
 
@@ -65,10 +84,10 @@ Contribuições a projetos de outras comunidades, com o estado de cada pull requ
 
 | Pull request | Contribuição | Estado em 26/12/2026 |
 |---|---|---|
-| [nextcloud/server#68705](https://github.com/nextcloud/server/pull/68705) | Correção em PHP no comando `db:convert-type`: interpretar porta e socket unix no hostname, com teste unitário | Aberto, aguardando revisão; DCO verde |
+| [nextcloud/server#68705](https://github.com/nextcloud/server/pull/68705) | Correção em PHP no comando `db:convert-type`: interpretar porta e socket unix no hostname, com teste unitário | Aberto, aguardando revisão; check DCO concluído com sucesso |
 | [crazy-goat/workerman-bundle#1319](https://github.com/crazy-goat/workerman-bundle/pull/1319) | Validação de host/porta inválidos em `servers[].listen` antes de subir o worker, com exceção própria e testes | Aberto, aguardando revisão |
 | [laraxot/laravelpizza.com#616](https://github.com/laraxot/laravelpizza.com/pull/616) | Internacionalização em Blade/Laravel: rótulo padrão do widget Meetup via chave de tradução `pub_theme`, em inglês e italiano | Aberto, aguardando revisão; GitGuardian verde |
-| [ChurchCRM/CRM#14481](https://github.com/ChurchCRM/CRM/pull/14481) | Teste Cypress cobrindo as opções dos dropdowns de membro adicionado no editor de família | Aberto em **draft**, aguardando revisão |
+| [ChurchCRM/CRM#14481](https://github.com/ChurchCRM/CRM/pull/14481) | Teste Cypress cobrindo as opções dos dropdowns de membro adicionado no editor de família | Aberto em **draft**, aguardando revisão; sem check-runs reportados no commit atual |
 | [ApoorvSaxena0109/runthere#260](https://github.com/ApoorvSaxena0109/runthere/pull/260) | Tradução do README para português brasileiro, registrada no validador de traduções do projeto | Aberto, aguardando revisão |
 
 ## Formação e cursos
