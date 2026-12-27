@@ -47,7 +47,7 @@ Conferidos via API do GitHub em 26/12/2026, sobre os 18 projetos próprios públ
 - **CI em 18 de 18 projetos**, com o último run da branch `main` concluído com sucesso nos 18.
 - **9 projetos com suíte de testes rodando no CI**: 5 Laravel (PHPUnit), 3 JavaScript puro (node:test) e 1 Java/Spring Boot (JUnit, com integração contra PostgreSQL real).
 - **9 sistemas PHP sem framework com CI de sintaxe** (`php -l` em PHP 8.2 e 8.3); em 6 deles o CI também importa o `database.sql` num MariaDB 10.11 real, duas vezes, para provar que o schema é reexecutável sem duplicar dados. Os 3 sistemas Firebird têm, por ora, só a checagem de sintaxe no CI — limitação declarada, não escondida.
-- **240 casos de teste versionados** nos repositórios (234 sem contar os `ExampleTest` de scaffold do Laravel): 117 em PHPUnit, 84 em node:test e 39 em JUnit. Contagem feita sobre os métodos/casos declarados no código-fonte publicado.
+- **240 casos de teste versionados rodando no CI** (234 sem contar os 6 métodos dos arquivos `ExampleTest` do Laravel): 117 em PHPUnit, 84 em node:test e 39 em JUnit. Contagem feita sobre os métodos/casos declarados no código-fonte publicado. Fora dessa conta, o crediario-parcelas tem **23 conferências de regressão executadas manualmente** contra um banco Firebird descartável — elas não rodam no CI e não entram nos 240.
 - **5 contribuições open source**: 1 incorporada (runthere, tradução de documentação), 3 abertas aguardando revisão e 1 em draft, detalhadas abaixo.
 
 ## Projetos em destaque
@@ -65,18 +65,18 @@ Os demais repositórios públicos cobrem estoque, fiado, entregas, fluxo de caix
 
 ## Qualidade e testes
 
-São **240 casos de teste versionados** (234 sem os `ExampleTest` de scaffold), distribuídos assim:
+São **240 casos de teste versionados rodando no CI** (234 sem os 6 métodos dos arquivos `ExampleTest`), distribuídos assim:
 
 | Suíte | Projetos | Casos |
 |---|---|---|
 | PHPUnit (Laravel) | api-agendamentos (39), produtos-ncm (24), pagamento-stripe-teste (23), agendamento-laravel (20), fila-emails-laravel (11) | 117 |
 | node:test (JavaScript puro) | site-negocio-local (34), quadro-tarefas (32), painel-cambio (18) | 84 |
-| JUnit (Java/Spring Boot) | spring-boot-production-ready-starter | 36 |
+| JUnit (Java/Spring Boot) | spring-boot-production-ready-starter | 39 |
 
 - **spring-boot-production-ready-starter:** 39 testes; CI com integração contra PostgreSQL real via TCP, stack Docker Compose com readiness, recuperação após `SIGKILL` do banco e auditoria Trivy da imagem. Build com Maven Wrapper e migrações Flyway versionadas.
 - **agendamento-laravel:** 20 testes de feature cobrindo as regras de conflito de horário; CI no GitHub Actions com testes, Pint, PHPStan/Larastan nível 5 e Composer Audit.
-- **Demais projetos Laravel** (API, fila de e-mails, pagamento, produtos NCM): suítes PHPUnit próprias rodando no CI, com dublês onde um serviço externo seria chamado — a suíte do pagamento, por exemplo, nunca chama a API do Stripe — e Composer Audit em quatro dos cinco projetos Laravel.
-- **Sistemas PHP sem framework:** CI de sintaxe em PHP 8.2/8.3 nos 9; importação do schema em MariaDB real nos 6 sistemas MySQL. Os 3 sistemas Firebird ainda não têm teste de integração no CI (o crediário tem um script de regressão versionado, executado manualmente contra um banco Firebird).
+- **Demais projetos Laravel** (API, fila de e-mails, pagamento, produtos NCM): suítes PHPUnit próprias rodando no CI, com dublês onde um serviço externo seria chamado — a suíte do pagamento, por exemplo, nunca chama a API do Stripe — e Composer Audit (`composer audit --locked`) nos cinco projetos Laravel.
+- **Sistemas PHP sem framework:** CI de sintaxe em PHP 8.2/8.3 nos 9; importação do schema em MariaDB real nos 6 sistemas MySQL. Os 3 sistemas Firebird ainda não têm teste de integração no CI; o crediário tem um script de regressão versionado com 23 conferências, executado manualmente contra um banco Firebird descartável — fora dos 240 casos do CI, contados à parte justamente por não rodarem no CI.
 
 ## Contribuições open source
 
