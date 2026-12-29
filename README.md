@@ -2,7 +2,9 @@
 
 <img src="assets/banner.png" alt="Lucas França — Desenvolvedor Full Stack" width="100%">
 
-**[Portfólio](https://0lucasf.github.io) · [LinkedIn](https://www.linkedin.com/in/lucas-franca-dev)**
+<a href="https://0lucasf.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0lucasf.github.io-0E7490?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=001D25" alt="Portfólio: 0lucasf.github.io"></a>
+<a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="https://img.shields.io/badge/LinkedIn-lucas--franca--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=001D25" alt="LinkedIn: lucas-franca-dev"></a>
+<a href="mailto:000.lucas.f@gmail.com"><img src="https://img.shields.io/badge/E--mail-000.lucas.f%40gmail.com-0E7490?style=for-the-badge&logo=gmail&logoColor=white&labelColor=001D25" alt="E-mail: 000.lucas.f@gmail.com"></a>
 
 </div>
 
@@ -30,6 +32,17 @@ Ele constrói sistemas completos para pequenas empresas — da modelagem de dado
 
 </div>
 
+## GitHub em números
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=0lucasf&show_icons=true&hide_border=true&bg_color=001D25&title_color=22D3EE&text_color=E6F4F8&icon_color=22D3EE&locale=pt-br&disable_animations=true" height="180" alt="Estatísticas do GitHub de Lucas França">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=0lucasf&layout=compact&hide_border=true&bg_color=001D25&title_color=22D3EE&text_color=E6F4F8&locale=pt-br&disable_animations=true" height="180" alt="Linguagens mais usadas por Lucas França">
+
+<img src="https://streak-stats.demolab.com?user=0lucasf&hide_border=true&background=001D25&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=E6F4F8&currStreakNum=E6F4F8&sideNums=E6F4F8&dates=9FB8C4&locale=pt_BR" alt="Sequência de contribuições de Lucas França no GitHub">
+
+</div>
+
 ## Competências, por nível de evidência
 
 Os níveis abaixo refletem o que os repositórios públicos deste perfil comprovam — não uma lista de desejos.
@@ -48,7 +61,7 @@ Conferidos via API do GitHub em 26/12/2026, sobre os 18 projetos próprios públ
 - **9 projetos com suíte de testes rodando no CI**: 5 Laravel (PHPUnit), 3 JavaScript puro (node:test) e 1 Java/Spring Boot (JUnit, com integração contra PostgreSQL real).
 - **9 sistemas PHP sem framework com CI de sintaxe** (`php -l` em PHP 8.2 e 8.3); em 6 deles o CI também importa o `database.sql` num MariaDB 10.11 real, duas vezes, para provar que o schema é reexecutável sem duplicar dados. Os 3 sistemas Firebird têm, por ora, só a checagem de sintaxe no CI — limitação declarada, não escondida.
 - **240 casos de teste versionados rodando no CI** (234 sem contar os 6 métodos dos arquivos `ExampleTest` do Laravel): 117 em PHPUnit, 84 em node:test e 39 em JUnit. Contagem feita sobre os métodos/casos declarados no código-fonte publicado. Fora dessa conta, o crediario-parcelas tem **23 conferências de regressão executadas manualmente** contra um banco Firebird descartável — elas não rodam no CI e não entram nos 240.
-- **5 contribuições open source**: 1 incorporada (runthere, tradução de documentação), 3 abertas aguardando revisão e 1 em draft, detalhadas abaixo.
+- **5 contribuições open source** (estado conferido em 29/12/2026): 2 incorporadas (runthere, tradução de documentação, e crazy-goat/workerman-bundle, código), 2 abertas aguardando revisão e 1 fechada sem incorporar, detalhadas abaixo.
 
 ## Projetos em destaque
 
@@ -80,14 +93,14 @@ São **240 casos de teste versionados rodando no CI** (234 sem os 6 métodos dos
 
 ## Contribuições open source
 
-Contribuições a projetos de outras comunidades, com o estado de cada pull request em 26/12/2026. A autoria é da contribuição descrita, não dos projetos.
+Contribuições a projetos de outras comunidades, com o estado de cada pull request em 29/12/2026. A autoria é da contribuição descrita, não dos projetos.
 
-| Pull request | Contribuição | Estado em 26/12/2026 |
+| Pull request | Contribuição | Estado em 29/12/2026 |
 |---|---|---|
-| [nextcloud/server#68705](https://github.com/nextcloud/server/pull/68705) | Correção em PHP no comando `db:convert-type`: interpretar porta e socket unix no hostname, com teste unitário | Aberto, aguardando revisão; check DCO concluído com sucesso |
-| [crazy-goat/workerman-bundle#1319](https://github.com/crazy-goat/workerman-bundle/pull/1319) | Validação de host/porta inválidos em `servers[].listen` antes de subir o worker, com exceção própria e testes | Aberto, aguardando revisão |
-| [laraxot/laravelpizza.com#616](https://github.com/laraxot/laravelpizza.com/pull/616) | Internacionalização em Blade/Laravel: rótulo padrão do widget Meetup via chave de tradução `pub_theme`, em inglês e italiano | Aberto, aguardando revisão; GitGuardian verde |
-| [ChurchCRM/CRM#14481](https://github.com/ChurchCRM/CRM/pull/14481) | Teste Cypress cobrindo as opções dos dropdowns de membro adicionado no editor de família | Aberto em **draft**, aguardando revisão; sem check-runs reportados no commit atual |
+| [nextcloud/server#68705](https://github.com/nextcloud/server/pull/68705) | Correção em PHP no comando `db:convert-type`: interpretar porta e socket unix no hostname, com teste unitário | Aberto, aguardando revisão |
+| [crazy-goat/workerman-bundle#1319](https://github.com/crazy-goat/workerman-bundle/pull/1319) | Validação de host/porta inválidos em `servers[].listen` antes de subir o worker, com exceção própria e testes | **Incorporada** em 27/12/2026 |
+| [laraxot/laravelpizza.com#616](https://github.com/laraxot/laravelpizza.com/pull/616) | Internacionalização em Blade/Laravel: rótulo padrão do widget Meetup via chave de tradução `pub_theme`, em inglês e italiano | Aberto, aguardando revisão |
+| [ChurchCRM/CRM#14481](https://github.com/ChurchCRM/CRM/pull/14481) | Teste Cypress cobrindo as opções dos dropdowns de membro adicionado no editor de família | Fechada pelo mantenedor em 27/12/2026, sem incorporar |
 | [ApoorvSaxena0109/runthere#260](https://github.com/ApoorvSaxena0109/runthere/pull/260) | Tradução do README para português brasileiro (documentação), registrada no validador de traduções do projeto | **Incorporada** em 26/12/2026 via [#278](https://github.com/ApoorvSaxena0109/runthere/pull/278); [tradução na main](https://github.com/ApoorvSaxena0109/runthere/blob/main/i18n/README.pt-BR.md) |
 
 ## Formação e cursos
