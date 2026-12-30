@@ -20,15 +20,15 @@ Ele constrói sistemas completos para pequenas empresas — da modelagem de dado
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,mysql" height="52" alt="PHP, Laravel, Java, Spring Boot e MySQL"> <img src="assets/postgresql-logo.png" height="46" alt="PostgreSQL"> <img src="assets/jakarta-icon.png" height="46" alt="Jakarta EE (em estudo)">
+<img src="assets/icons/php.svg" height="48" alt="PHP"> <img src="assets/icons/laravel.svg" height="48" alt="Laravel"> <img src="assets/icons/java.svg" height="48" alt="Java"> <img src="assets/icons/spring.svg" height="48" alt="Spring Boot"> <img src="assets/icons/mysql.svg" height="48" alt="MySQL"> <img src="assets/icons/postgresql.svg" height="48" alt="PostgreSQL"> <img src="assets/icons/jakarta.png" height="48" alt="Jakarta EE (em estudo)">
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,html,css" height="52" alt="JavaScript, HTML5 e CSS3">
+<img src="assets/icons/javascript.svg" height="48" alt="JavaScript"> <img src="assets/icons/html5.svg" height="48" alt="HTML5"> <img src="assets/icons/css3.svg" height="48" alt="CSS3">
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,vscode" height="52" alt="Git e VS Code"> <img src="assets/composer-icone.png" height="49" alt="Composer"> <img src="https://skillicons.dev/icons?i=postman,docker,githubactions" height="52" alt="Postman, Docker e GitHub Actions">
+<img src="assets/icons/git.svg" height="48" alt="Git"> <img src="assets/icons/vscode.svg" height="48" alt="VS Code"> <img src="assets/icons/composer.svg" height="48" alt="Composer"> <img src="assets/icons/postman.svg" height="48" alt="Postman"> <img src="assets/icons/docker.svg" height="48" alt="Docker"> <img src="assets/icons/githubactions.svg" height="48" alt="GitHub Actions">
 
 </div>
 
