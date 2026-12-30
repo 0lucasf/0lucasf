@@ -18,17 +18,21 @@ Ele constrói sistemas completos para pequenas empresas — da modelagem de dado
 
 <div align="center">
 
-**Backend**
+**Back-end**
 
-<img src="assets/icons/php.svg" height="48" alt="PHP"> <img src="assets/icons/laravel.svg" height="48" alt="Laravel"> <img src="assets/icons/java.svg" height="48" alt="Java"> <img src="assets/icons/spring.svg" height="48" alt="Spring Boot"> <img src="assets/icons/mysql.svg" height="48" alt="MySQL"> <img src="assets/icons/postgresql.svg" height="48" alt="PostgreSQL"> <img src="assets/icons/jakarta.png" height="48" alt="Jakarta EE (em estudo)">
+<img src="assets/icons/php.svg" height="48" alt="PHP"> <img src="assets/icons/laravel.svg" height="48" alt="Laravel"> <img src="assets/icons/java.svg" height="48" alt="Java"> <img src="assets/icons/jakarta.png" height="48" alt="Jakarta EE (em estudo)"> <img src="assets/icons/spring.svg" height="48" alt="Spring Boot"> <img src="assets/icons/csharp.svg" height="48" alt="C#"> <img src="assets/icons/dotnet.svg" height="48" alt=".NET"> <img src="assets/icons/composer.svg" height="48" alt="Composer"> <img src="assets/icons/postman.svg" height="48" alt="Postman">
 
-**Frontend**
+**Banco de dados**
+
+<img src="assets/icons/mysql.svg" height="48" alt="MySQL"> <img src="assets/icons/postgresql.svg" height="48" alt="PostgreSQL"> <img src="assets/icons/firebird.png" height="48" alt="Firebird"> <img src="assets/icons/sql.png" height="48" alt="SQL">
+
+**Front-end**
 
 <img src="assets/icons/javascript.svg" height="48" alt="JavaScript"> <img src="assets/icons/html5.svg" height="48" alt="HTML5"> <img src="assets/icons/css3.svg" height="48" alt="CSS3">
 
 **Ferramentas**
 
-<img src="assets/icons/git.svg" height="48" alt="Git"> <img src="assets/icons/vscode.svg" height="48" alt="VS Code"> <img src="assets/icons/composer.svg" height="48" alt="Composer"> <img src="assets/icons/postman.svg" height="48" alt="Postman"> <img src="assets/icons/docker.svg" height="48" alt="Docker"> <img src="assets/icons/githubactions.svg" height="48" alt="GitHub Actions">
+<img src="assets/icons/git.svg" height="48" alt="Git"> <img src="assets/icons/docker.svg" height="48" alt="Docker"> <img src="assets/icons/githubactions.svg" height="48" alt="GitHub Actions"> <img src="assets/icons/vscode.svg" height="48" alt="VS Code">
 
 </div>
 
