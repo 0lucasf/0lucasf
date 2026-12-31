@@ -62,7 +62,7 @@ Os níveis abaixo refletem o que os repositórios públicos deste perfil comprov
 Conferidos em 31/12/2026, sobre os **20 projetos de software próprios públicos** (sem contar o repositório do perfil, o do site portfólio, o piloto privado e os 5 forks de contribuições open source — 27 repositórios públicos no total):
 
 - **CI em 20 de 20 projetos**, com o último run da branch `main` concluído com sucesso nos 20 (o OficinaFlow tem 6 workflows: backend, frontend, E2E, Compose, homologação e segurança).
-- **687 casos de teste executados e aprovados no CI**, somando as suítes de todos os projetos (detalhe na seção Qualidade e testes).
+- **657 casos de teste únicos** somando as suítes dos 20 projetos — **979 execuções aprovadas no CI** quando se contam as repetições de matrizes e jobs (detalhe e método na seção Qualidade e testes).
 - **Dependabot semanal nos 20 projetos** (Composer, npm, NuGet, Maven, Docker e GitHub Actions, conforme cada stack) e alertas de vulnerabilidade ativados nos 20, com **0 alertas abertos** em 31/12/2026. Cada atualização chega como pull request e só entra após revisão e CI verde — nada é mesclado automaticamente.
 - **Licença MIT em 19 dos 20 projetos**, verificada arquivo a arquivo. O OficinaFlow ainda não tem licença definida (decisão pendente) — por isso ele não é apresentado como MIT.
 - **5 contribuições open source** (estado conferido em 31/12/2026): 2 incorporadas (runthere, tradução de documentação, e crazy-goat/workerman-bundle, código), 2 abertas aguardando revisão e 1 fechada sem incorporar, detalhadas abaixo.
@@ -71,7 +71,7 @@ Conferidos em 31/12/2026, sobre os **20 projetos de software próprios públicos
 
 | Projeto | O que demonstra | Stack |
 |---|---|---|
-| [oficinaflow](https://github.com/0lucasf/oficinaflow) | Sistema de ordens de serviço para assistência técnica: monorepo Spring Boot + React/TypeScript + PostgreSQL, papéis admin/técnico, refresh rotativo revogável, E2E Playwright e 196 casos executados no CI (78 backend, 71 frontend, 47 E2E) | Java 21 · Spring Boot · React · TypeScript · PostgreSQL |
+| [oficinaflow](https://github.com/0lucasf/oficinaflow) | Sistema de ordens de serviço para assistência técnica: monorepo Spring Boot + React/TypeScript + PostgreSQL, papéis admin/técnico, refresh rotativo revogável, E2E Playwright e 166 casos de teste únicos (78 backend, 71 frontend, 17 E2E; o E2E roda 47 execuções nos 3 navegadores) | Java 21 · Spring Boot · React · TypeScript · PostgreSQL |
 | [pagamentos-webhook-dotnet](https://github.com/0lucasf/pagamentos-webhook-dotnet) | API de webhooks de pagamento com idempotência, conflito em duplicado divergente (409) e reivindicação atômica contra processamento simultâneo; 48 testes, incluindo PostgreSQL real no CI | C# · .NET 8 · PostgreSQL |
 | [spring-boot-production-ready-starter](https://github.com/0lucasf/spring-boot-production-ready-starter) | Base de aplicação Java com migrações versionadas, health probes, container sem root, 39 testes e CI com integração contra PostgreSQL real, recuperação de crash e varredura Trivy | Java 21 · Spring Boot · PostgreSQL · Flyway · Docker |
 | [produtos-ncm](https://github.com/0lucasf/produtos-ncm) | Cadastro de produtos com NCM validado na tabela oficial da Receita Federal (10.516 códigos), login, painel, CRUD e sugestão por código ou descrição; 24 testes PHPUnit no CI | Laravel · SQLite |
@@ -84,11 +84,11 @@ Os demais repositórios públicos cobrem estoque, fiado, entregas, fluxo de caix
 
 ## Qualidade e testes
 
-São **687 casos de teste executados e aprovados no CI** (contagem de 31/12/2026, somando a última execução verde de cada suíte; no E2E do OficinaFlow contam as execuções por navegador/projeto):
+São **657 casos de teste únicos** (contagem de 31/12/2026, caso a caso no código e conferida nos logs do CI da `main`). Contando também as execuções repetidas em matrizes e jobs — E2E nos 3 navegadores, suíte do api-agendamentos em 3 bancos, backend do OficinaFlow em H2 e PostgreSQL, starter em 3 jobs, unidade do ordens-servico em 2 versões de PHP — são **979 execuções aprovadas** por rodada completa de CI. A tabela abaixo soma os casos únicos:
 
-| Suíte | Projetos | Casos |
+| Suíte | Projetos | Casos únicos |
 |---|---|---|
-| OficinaFlow (JUnit + Vitest + Playwright) | backend (78), frontend (71), E2E (47) | 196 |
+| OficinaFlow (JUnit + Vitest + Playwright) | backend (78), frontend (71), E2E (17 únicos, 47 execuções) | 166 |
 | PHP sem framework (integração MariaDB/Firebird reais) | sistema-chamados-web (27), controle-estoque-php (18), controle-entregas (17), fluxo-caixa (17), ordens-servico (17 + 34 do alerta de parada), controle-fiado (15), controle-validade (12), crediario-parcelas (12 + 23 do carnê), controle-ponto (10) | 202 |
 | PHPUnit (Laravel) | api-agendamentos (39), produtos-ncm (24), pagamento-stripe-teste (23), agendamento-laravel (20), fila-emails-laravel (11) | 117 |
 | node:test (JavaScript puro) | site-negocio-local (34), quadro-tarefas (32), painel-cambio (19) | 85 |
