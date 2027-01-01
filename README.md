@@ -10,7 +10,7 @@
 
 ## Sobre
 
-Lucas França é desenvolvedor Full Stack de Bom Conselho, PE, com foco em back-end. Formou-se Técnico em Redes de Computadores integrado ao Ensino Médio pela ETE Francisco de Matos Sobrinho, com formatura em 18/12/2026.
+Lucas França é desenvolvedor Full Stack com foco em back-end. Formou-se Técnico em Redes de Computadores integrado ao Ensino Médio pela ETE Francisco de Matos Sobrinho, com formatura em 18/12/2026.
 
 Ele constrói sistemas completos para pequenas empresas — da modelagem de dados à entrega funcionando — e publica os projetos com README, instruções de execução e limitações declaradas. Na escola, participou de quatro projetos de pesquisa FACEPE no Espaço CRIA (EmpatiBot CRIA, BoviGuard, Educação Digital Crítica e Laboratório de Fotografia Química), foi monitor de Matemática e vice-presidente do Grêmio Estudantil.
 
