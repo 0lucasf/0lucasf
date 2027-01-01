@@ -53,25 +53,24 @@ Os níveis abaixo refletem o que os repositórios públicos deste perfil comprov
 
 | Nível | Tecnologias e práticas |
 |---|---|
-| **Prática comprovada em projetos públicos** | PHP orientado a objetos e Laravel (Eloquent, Blade, migrations, autenticação, filas/jobs); APIs REST com token (Sanctum) e webhook assinado; MySQL e SQL; Firebird com stored procedures, triggers, views e generators (PSQL); JavaScript, HTML5 e CSS3 sem framework; Git e GitHub; testes com PHPUnit e node:test; Composer; GitHub Actions (CI nos 20 projetos próprios, Dependabot semanal nos 20) |
-| **Em desenvolvimento, com projeto público recente** | Java 21 e Spring Boot; PostgreSQL; Flyway; Docker e Docker Compose; Maven (spring-boot-production-ready-starter e OficinaFlow); React e TypeScript (front-end do OficinaFlow); C# e .NET 8 (pagamentos-webhook-dotnet) |
-| **Em estudo, ainda sem projeto público** | Jakarta EE; Python; C/C++ |
+| **Prática comprovada em projetos públicos** | PHP orientado a objetos e Laravel (Eloquent, Blade, migrations, autenticação, filas/jobs); APIs REST com token (Sanctum) e webhook assinado; MySQL e SQL; Firebird com stored procedures, triggers, views e generators (PSQL); JavaScript, HTML5 e CSS3 sem framework; Git e GitHub; testes com PHPUnit e node:test; Composer; GitHub Actions (CI nos 19 projetos próprios, Dependabot semanal nos 19) |
+| **Em desenvolvimento, com projeto público recente** | Java 21 e Spring Boot; PostgreSQL; Flyway; Docker e Docker Compose; Maven (spring-boot-production-ready-starter); C# e .NET 8 (pagamentos-webhook-dotnet) |
+| **Em estudo, ainda sem projeto público** | Jakarta EE; React e TypeScript; Python; C/C++ |
 
 ## Indicadores verificados
 
-Conferidos em 31/12/2026, sobre os **20 projetos de software próprios públicos** (sem contar o repositório do perfil, o do site portfólio, o piloto privado e os 5 forks de contribuições open source — 27 repositórios públicos no total):
+Conferidos em 31/12/2026, sobre os **19 projetos de software próprios públicos** (sem contar o repositório do perfil, o do site portfólio, o piloto privado e os 5 forks de contribuições open source — 26 repositórios públicos no total):
 
-- **CI em 20 de 20 projetos**, com o último run da branch `main` concluído com sucesso nos 20 (o OficinaFlow tem 6 workflows: backend, frontend, E2E, Compose, homologação e segurança).
-- **824 casos de teste nos 20 repositórios** — **1.311 execuções por rodada completa de CI**, contando as repetições por banco, versão de PHP e navegador (contagem de 01/01/2027; detalhe, método e evidência na seção Qualidade e testes).
-- **Dependabot semanal nos 20 projetos** (Composer, npm, NuGet, Maven, Docker e GitHub Actions, conforme cada stack) e alertas de vulnerabilidade ativados nos 20, com **0 alertas abertos** em 31/12/2026. Cada atualização chega como pull request e só entra após revisão e CI verde — nada é mesclado automaticamente.
-- **Licença MIT em 19 dos 20 projetos**, verificada arquivo a arquivo. O OficinaFlow ainda não tem licença definida (decisão pendente) — por isso ele não é apresentado como MIT.
+- **CI em 19 de 19 projetos**, com o último run da branch `main` concluído com sucesso nos 19.
+- **658 casos de teste nos 19 repositórios** — **1.037 execuções por rodada completa de CI**, contando as repetições por banco e versão de PHP (contagem de 01/01/2027; detalhe, método e evidência na seção Qualidade e testes).
+- **Dependabot semanal nos 19 projetos** (Composer, npm, NuGet, Maven, Docker e GitHub Actions, conforme cada stack) e alertas de vulnerabilidade ativados nos 19, com **0 alertas abertos** em 31/12/2026. Cada atualização chega como pull request e só entra após revisão e CI verde — nada é mesclado automaticamente.
+- **Licença MIT nos 19 projetos**, verificada arquivo a arquivo.
 - **5 contribuições open source** (estado conferido em 31/12/2026): 2 incorporadas (runthere, tradução de documentação, e crazy-goat/workerman-bundle, código), 2 abertas aguardando revisão e 1 fechada sem incorporar, detalhadas abaixo.
 
 ## Projetos em destaque
 
 | Projeto | O que demonstra | Stack |
 |---|---|---|
-| [oficinaflow](https://github.com/0lucasf/oficinaflow) | Sistema de ordens de serviço para assistência técnica: monorepo Spring Boot + React/TypeScript + PostgreSQL, papéis admin/técnico, refresh rotativo revogável, E2E Playwright e 166 casos de teste (78 backend, 71 frontend, 17 E2E; o E2E roda 47 execuções nos 3 navegadores) | Java 21 · Spring Boot · React · TypeScript · PostgreSQL |
 | [pagamentos-webhook-dotnet](https://github.com/0lucasf/pagamentos-webhook-dotnet) | API de webhooks de pagamento com idempotência, conflito em duplicado divergente (409) e reivindicação atômica contra processamento simultâneo; 56 testes, incluindo PostgreSQL real no CI | C# · .NET 8 · PostgreSQL |
 | [spring-boot-production-ready-starter](https://github.com/0lucasf/spring-boot-production-ready-starter) | Base de aplicação Java com migrações versionadas, health probes, container sem root, 39 testes e CI com integração contra PostgreSQL real, recuperação de crash e varredura Trivy | Java 21 · Spring Boot · PostgreSQL · Flyway · Docker |
 | [produtos-ncm](https://github.com/0lucasf/produtos-ncm) | Cadastro de produtos com NCM validado na tabela oficial da Receita Federal (10.516 códigos), login, painel, CRUD e sugestão por código ou descrição; 24 testes PHPUnit no CI | Laravel · SQLite |
@@ -84,18 +83,16 @@ Os demais repositórios públicos cobrem estoque, fiado, entregas, fluxo de caix
 
 ## Qualidade e testes
 
-São **824 casos de teste nos 20 repositórios** (contagem de 01/01/2027). Contando também as execuções repetidas em matrizes e jobs — E2E nos 3 navegadores, suíte do api-agendamentos em 3 bancos, backend do OficinaFlow em H2 e PostgreSQL, starter em 3 suítes completas, suíte de segurança dos PHP puros em PHP 8.2 e 8.3 — são **1.311 execuções aprovadas** por rodada completa de CI. Os 824 não são casos únicos/distintos: a suíte de segurança de login tem 17 casos no mesmo template nos 9 projetos PHP sem framework (153 dos 824, um por repositório). Método: casos contados no código de cada suíte (parametrizados expandidos) e conferidos contra o total impresso nos logs do CI da `main`; execuções são a soma dos casos aprovados em todos os jobs/matrizes de uma rodada completa (skipped não conta). Tabela por repositório, com link do run de CI de cada um: [docs/contagem-testes.md](docs/contagem-testes.md). A tabela abaixo soma os casos por suíte:
+São **658 casos de teste nos 19 repositórios** (contagem de 01/01/2027). Contando também as execuções repetidas em matrizes e jobs — suíte do api-agendamentos em 3 bancos, starter em 3 suítes completas, suíte de segurança dos PHP puros em PHP 8.2 e 8.3 — são **1.037 execuções aprovadas** por rodada completa de CI. Os 658 não são casos únicos/distintos: a suíte de segurança de login tem 17 casos no mesmo template nos 9 projetos PHP sem framework (153 dos 658, um por repositório). Método: casos contados no código de cada suíte (parametrizados expandidos) e conferidos contra o total impresso nos logs do CI da `main`; execuções são a soma dos casos aprovados em todos os jobs/matrizes de uma rodada completa (skipped não conta). Tabela por repositório, com link do run de CI de cada um: [docs/contagem-testes.md](docs/contagem-testes.md). A tabela abaixo soma os casos por suíte:
 
 | Suíte | Projetos | Casos |
 |---|---|---|
-| OficinaFlow (JUnit + Vitest + Playwright) | backend (78), frontend (71), E2E (17 casos, 47 execuções nos 3 navegadores) | 166 |
 | PHP sem framework (integração MariaDB/Firebird reais) | sistema-chamados-web (27), controle-estoque-php (18), controle-entregas (17), fluxo-caixa (17), ordens-servico (17 + 34 do alerta de parada), controle-fiado (15), controle-validade (12), crediario-parcelas (12 + 23 do carnê), controle-ponto (10) + segurança de login (17 em cada um dos 9) | 355 |
 | PHPUnit (Laravel) | api-agendamentos (45), produtos-ncm (24), pagamento-stripe-teste (23), agendamento-laravel (20), fila-emails-laravel (11) | 123 |
 | node:test (JavaScript puro) | site-negocio-local (34), quadro-tarefas (32), painel-cambio (19) | 85 |
 | xUnit (C#/.NET 8) | pagamentos-webhook-dotnet (com PostgreSQL real no CI) | 56 |
 | JUnit (Java/Spring Boot) | spring-boot-production-ready-starter | 39 |
 
-- **OficinaFlow:** 6 workflows verdes na `main`; backend contra PostgreSQL real, frontend com cobertura, E2E Playwright na stack real (Chromium, Firefox e WebKit, com axe), Compose de checkout limpo, homologação (carga, backup/restauração, trava de produção) e Trivy em arquivos e imagens.
 - **pagamentos-webhook-dotnet:** 56/56 no CI com PostgreSQL real, incluindo duplicado divergente retornando 409 e dois processadores simultâneos conciliando uma única vez.
 - **Sistemas PHP sem framework:** os 9 rodam integração contra banco real no CI e a suíte de segurança de login (17 casos, PHP 8.2 e 8.3) — 6 em MariaDB 10.11 e 3 em Firebird 3 — com backup e restauração comparando contagens; o sistema de chamados tem autenticação e papéis (solicitante, técnico e admin) testados, incluindo disputa simultânea cancelar × resolver.
 - **Projetos Laravel:** suítes PHPUnit no CI e Composer Audit (`composer audit --locked`) nos cinco; o agendamento também roda Pint e PHPStan/Larastan nível 5.

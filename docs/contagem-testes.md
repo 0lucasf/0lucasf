@@ -1,32 +1,31 @@
 # Contagem de testes — método e evidência
 
-Contagem de 01/01/2027, sobre os 20 projetos de software próprios públicos
+Contagem de 01/01/2027, sobre os 19 projetos de software próprios públicos
 de [@0lucasf](https://github.com/0lucasf).
 
-**824 casos de teste nos 20 repositórios — 1.311 execuções por rodada
-completa de CI**, contando as repetições por banco, versão de PHP e
-navegador.
+**658 casos de teste nos 19 repositórios — 1.037 execuções por rodada
+completa de CI**, contando as repetições por banco e versão de PHP.
 
 ## Método
 
 1. **Casos por repositório**: PHPUnit `public function test*`; scripts PHP
    sem framework: chamadas `caso(`/`conferir(` expandindo laços de cenários;
-   `node:test`/Vitest `test(`/`it(`; Playwright `test(`; JUnit `@Test`;
+   `node:test` `test(`/`it(`; JUnit `@Test`;
    xUnit `[Fact]` + `[Theory]` expandido pelos `[InlineData]`.
 2. **Conferência**: o total contado no código bate com o total impresso
    pela suíte no log do run de CI do commit citado (ex.: `17 casos,
-   0 falhas`, `OK (45 tests…)`, `Tests run: 78…`, `47 passed`).
+   0 falhas`, `OK (45 tests…)`, `Tests run: 39…`).
 3. **Execuções**: soma dos casos **aprovados** em todos os jobs/matrizes de
    uma rodada completa do mesmo commit (repetição por banco, versão de PHP,
-   navegador ou job conta). Caso skipped não conta como execução.
+   job conta). Caso skipped não conta como execução.
 4. Laços dentro de um único caso não inflam a contagem: só contam os casos
    que a suíte reporta.
 
-Ressalvas: os 824 **não são casos únicos/distintos** — a suíte de segurança
+Ressalvas: os 658 **não são casos únicos/distintos** — a suíte de segurança
 de login (`tests/seguranca.php`, 17 casos) é o mesmo template nos 9 projetos
-PHP sem framework, somando 153 dos 824. As 1.311 execuções contam só casos
-das suítes: lint, backup/restauração, smoke de Compose/homologação/segurança
-e deploys de Pages são checks reais de CI que ficam fora do número.
+PHP sem framework, somando 153 dos 658. As 1.037 execuções contam só casos
+das suítes: lint, backup/restauração e deploys de Pages são checks reais de
+CI que ficam fora do número.
 
 ## Por repositório
 
@@ -42,7 +41,6 @@ e deploys de Pages são checks reais de CI que ficam fora do número.
 | crediario-parcelas | `099470c` | [run](https://github.com/0lucasf/crediario-parcelas/actions/runs/53055378897) | 52 | 69 | integração Firebird 12 + carnê 23 + segurança 17×2 |
 | fila-emails-laravel | `95fb7aa` | [run](https://github.com/0lucasf/fila-emails-laravel/actions/runs/53054588003) | 11 | 11 | PHPUnit 11 |
 | fluxo-caixa | `76709e7` | [run](https://github.com/0lucasf/fluxo-caixa/actions/runs/53054520841) | 34 | 51 | integração 17 + segurança 17×2 |
-| oficinaflow | `9f2c37b` | [backend](https://github.com/0lucasf/oficinaflow/actions/runs/53058561312) · [frontend](https://github.com/0lucasf/oficinaflow/actions/runs/53058561307) · [E2E](https://github.com/0lucasf/oficinaflow/actions/runs/53058561310) | 166 | 274 | backend JUnit 78×2 (H2 + PostgreSQL) + Vitest 71 + E2E 47 aprovados de 51 agendados |
 | ordens-servico | `d51f85f` | [run](https://github.com/0lucasf/ordens-servico/actions/runs/53054524178) | 68 | 145 | integração 17 + parada 30×2 (unidade, PHP 8.2/8.3) + parada 34 (com MariaDB) + segurança 17×2 |
 | pagamento-stripe-teste | `ece3c99` | [run](https://github.com/0lucasf/pagamento-stripe-teste/actions/runs/53054602114) | 23 | 23 | PHPUnit 23 |
 | pagamentos-webhook-dotnet | `6095ebd` | [run](https://github.com/0lucasf/pagamentos-webhook-dotnet/actions/runs/53070692351) | 56 | 56 | 54 `[Fact]` + 1 `[Theory]` × 2 `[InlineData]` |
@@ -52,11 +50,9 @@ e deploys de Pages são checks reais de CI que ficam fora do número.
 | sistema-chamados-web | `26a96c4` | [run](https://github.com/0lucasf/sistema-chamados-web/actions/runs/53054527175) | 44 | 61 | integração 27 + segurança 17×2 |
 | site-negocio-local | `e43d964` | [run](https://github.com/0lucasf/site-negocio-local/actions/runs/53054688957) | 34 | 34 | node:test 34 |
 | spring-boot-production-ready-starter | `ef727ba` | [run](https://github.com/0lucasf/spring-boot-production-ready-starter/actions/runs/53054869979) | 39 | 115 | 38 aprovados × 3 suítes completas + 1 condicional no job Docker |
-| **Total** | | | **824** | **1.311** | |
+| **Total** | | | **658** | **1.037** | |
 
 Skipped/condicional: no starter, 1 caso condicional é skipped nas 3 suítes
-completas e passa no job Docker (115 = 38×3 + 1); no E2E do OficinaFlow,
-4 dos 51 agendados são skipped (specs de screenshot só no Chromium, onde
-passam); no ordens-servico, os 4 casos de banco da suíte de parada rodam só
-no job com MariaDB. Nenhum caso definido fica sem executar numa rodada
-completa.
+completas e passa no job Docker (115 = 38×3 + 1); no ordens-servico, os 4
+casos de banco da suíte de parada rodam só no job com MariaDB. Nenhum caso
+definido fica sem executar numa rodada completa.
