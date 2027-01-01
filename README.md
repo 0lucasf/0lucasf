@@ -2,9 +2,9 @@
 
 <img src="assets/banner.png" alt="Lucas França — Desenvolvedor Full Stack" width="100%">
 
-<a href="https://0lucasf.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0lucasf.github.io-0E7490?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=001D25" alt="Portfólio: 0lucasf.github.io"></a>
-<a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="https://img.shields.io/badge/LinkedIn-lucas--franca--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=001D25" alt="LinkedIn: lucas-franca-dev"></a>
-<a href="mailto:000.lucas.f@gmail.com"><img src="https://img.shields.io/badge/E--mail-000.lucas.f%40gmail.com-0E7490?style=for-the-badge&logo=gmail&logoColor=white&labelColor=001D25" alt="E-mail: 000.lucas.f@gmail.com"></a>
+<a href="https://0lucasf.github.io"><img src="assets/contato-portfolio.svg" alt="Portfólio: 0lucasf.github.io" width="430"></a><br>
+<a href="https://www.linkedin.com/in/lucas-franca-dev"><img src="assets/contato-linkedin.svg" alt="LinkedIn: lucas-franca-dev" width="430"></a><br>
+<a href="mailto:000.lucas.f@gmail.com"><img src="assets/contato-email.svg" alt="E-mail: 000.lucas.f@gmail.com" width="430"></a>
 
 </div>
 

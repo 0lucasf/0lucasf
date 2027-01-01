@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="38" viewBox="0 0 430 38" role="img" aria-label="E-MAIL: 000.LUCAS.F@GMAIL.COM">
+  <defs><clipPath id="r"><rect width="430" height="38" rx="6"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="146" height="38" fill="#111827"/>
+    <rect x="146" width="284" height="38" fill="#0E7490"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Verdana, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" letter-spacing="1">
+    <text x="73" y="24" text-anchor="middle">E-MAIL</text>
+    <text x="288" y="24" text-anchor="middle">000.LUCAS.F@GMAIL.COM</text>
+  </g>
+</svg>
